@@ -28,22 +28,10 @@
         <aside class="hero__panel" aria-label="Headline journey numbers">
           <p class="panel-kicker">Recorded journey</p>
           <dl class="journey-readout">
-            <div>
-              <dt>Started at</dt>
-              <dd><span data-stat="startWeight">109.85</span> kg</dd>
-            </div>
-            <div>
-              <dt>Latest</dt>
-              <dd><span data-stat="latestWeight">88.3</span> kg</dd>
-            </div>
-            <div class="journey-readout__strong">
-              <dt>Total down</dt>
-              <dd><span data-stat="totalLost">21.55</span> kg</dd>
-            </div>
-            <div>
-              <dt>Across</dt>
-              <dd><span data-stat="durationDays">130</span> days</dd>
-            </div>
+            <div><dt>Started at</dt><dd><span data-stat="startWeight">109.85</span> kg</dd></div>
+            <div><dt>Latest</dt><dd><span data-stat="latestWeight">88.3</span> kg</dd></div>
+            <div class="journey-readout__strong"><dt>Total down</dt><dd><span data-stat="totalLost">21.55</span> kg</dd></div>
+            <div><dt>Across</dt><dd><span data-stat="durationDays">130</span> days</dd></div>
           </dl>
         </aside>
       </section>
@@ -60,37 +48,63 @@
         </div>
 
         <div class="stat-stack" aria-label="Basic CSV-derived stats">
-          <article class="stat-pill stat-pill--wide">
-            <span class="stat-pill__label">First logged weigh-in</span>
-            <strong><span data-stat="startWeight">109.85</span> kg</strong>
-            <time datetime="2026-01-13" data-stat="startDate">13 Jan 2026</time>
-          </article>
-          <article class="stat-pill stat-pill--accent">
-            <span class="stat-pill__label">Latest logged weigh-in</span>
-            <strong><span data-stat="latestWeight">88.3</span> kg</strong>
-            <time datetime="2026-05-22" data-stat="latestDate">22 May 2026</time>
-          </article>
-          <article class="stat-pill">
-            <span class="stat-pill__label">Total recorded loss</span>
-            <strong><span data-stat="totalLost">21.55</span> kg</strong>
-            <span>Every populated weigh-in moves the story forward.</span>
-          </article>
-          <article class="stat-pill stat-pill--quiet">
-            <span class="stat-pill__label">Journey length</span>
-            <strong><span data-stat="durationDays">130</span> days</strong>
-            <span><span data-stat="weighInCount">20</span> populated weigh-ins in the CSV.</span>
-          </article>
+          <article class="stat-pill stat-pill--wide"><span class="stat-pill__label">First logged weigh-in</span><strong>109.85 kg</strong><time datetime="2026-01-13">13 Jan 2026</time></article>
+          <article class="stat-pill stat-pill--accent"><span class="stat-pill__label">Latest logged weigh-in</span><strong>88.3 kg</strong><time datetime="2026-05-22">22 May 2026</time></article>
+          <article class="stat-pill"><span class="stat-pill__label">Total recorded loss</span><strong>21.55 kg</strong><span>Every populated weigh-in was a new low.</span></article>
+          <article class="stat-pill stat-pill--quiet"><span class="stat-pill__label">Journey length</span><strong>130 days</strong><span>20 populated weigh-ins in the CSV.</span></article>
+        </div>
+      </section>
+
+      <section class="chart-section" aria-labelledby="chart-title">
+        <div class="section-intro">
+          <p class="eyebrow">Twenty weigh-ins, one direction</p>
+          <h2 id="chart-title">From 109.85 kg to 88.3 kg.</h2>
+          <p>
+            The line uses only populated weigh-ins from the CSV. It does not pretend
+            there was a daily scale reading; it simply joins the recorded checkpoints
+            so the shape of the journey is easy to feel.
+          </p>
+        </div>
+
+        <div class="chart-card" aria-label="Weight over time line chart from 13 January to 22 May 2026">
+          <div class="chart-card__topline">
+            <span>Weight over time</span>
+            <strong>−21.55 kg</strong>
+          </div>
+          <svg class="weight-chart" viewBox="0 0 100 100" role="img" aria-labelledby="weight-chart-title weight-chart-desc" preserveAspectRatio="none">
+            <title id="weight-chart-title">Jez's recorded weight trend</title>
+            <desc id="weight-chart-desc">A line chart showing recorded weight falling from 109.85 kg on 13 January 2026 to 88.3 kg on 22 May 2026.</desc>
+            <g class="chart-grid" aria-hidden="true"><line x1="0" y1="0" x2="100" y2="0"/><line x1="0" y1="50" x2="100" y2="50"/><line x1="0" y1="100" x2="100" y2="100"/></g>
+            <polyline class="chart-line" points="0.00,0.00 4.65,11.37 11.63,21.11 15.50,24.59 20.93,32.48 26.36,36.66 31.78,42.23 37.21,48.03 42.64,54.06 48.06,61.48 53.49,67.05 58.91,70.53 65.12,74.71 69.77,78.19 75.19,83.06 80.62,83.53 86.05,83.76 91.47,92.81 96.90,93.74 100.00,100.00"/>
+            <g class="chart-points">
+              <circle cx="0.00" cy="0.00" r="1.7"><title>13 Jan: 109.85 kg</title></circle><circle cx="15.50" cy="24.59" r="1.7"><title>2 Feb: 104.55 kg, 5 kg down</title></circle><circle cx="37.21" cy="48.03" r="1.7"><title>2 Mar: 99.5 kg, 10 kg down</title></circle><circle cx="58.91" cy="70.53" r="1.7"><title>30 Mar: 94.65 kg, 15 kg down</title></circle><circle cx="91.47" cy="92.81" r="1.7"><title>11 May: 89.85 kg, 20 kg down</title></circle><circle cx="100.00" cy="100.00" r="1.9"><title>22 May: 88.3 kg</title></circle>
+            </g>
+          </svg>
+          <div class="chart-axis" aria-hidden="true"><span>13 Jan</span><span>22 May</span></div>
+        </div>
+      </section>
+
+      <section class="insights-section" aria-labelledby="insights-title">
+        <div class="section-intro">
+          <p class="eyebrow">Little data victory laps</p>
+          <h2 id="insights-title">A few reasons this deserves the big glass.</h2>
+        </div>
+        <div class="insight-grid">
+          <article class="insight-card insight-card--feature"><span class="stat-pill__label">Consistency</span><strong>20 / 20</strong><p>Every populated weigh-in landed as a new low. No noisy dashboard spin needed.</p></article>
+          <article class="insight-card"><span class="stat-pill__label">Pace</span><strong>1.16 kg/week</strong><p>Average loss across the 18.6-week recorded journey.</p></article>
+          <article class="insight-card"><span class="stat-pill__label">Body weight</span><strong>19.6%</strong><p>Of starting body weight recorded as lost between the first and latest weigh-in.</p></article>
+          <article class="insight-card"><span class="stat-pill__label">Milestones</span><strong>5, 10, 15, 20</strong><p>Each major kg-loss checkpoint was reached before the final weigh-in.</p></article>
         </div>
       </section>
 
       <section class="note-section" aria-labelledby="note-title">
         <div class="note-card">
-          <p class="eyebrow">First build slice</p>
-          <h2 id="note-title">A strong opening, ready for the full story.</h2>
+          <p class="eyebrow">Next build slice</p>
+          <h2 id="note-title">The chart is in. The scroll story is next.</h2>
           <p>
-            The headline achievement is in place. Next up: richer journey
-            insights, a proper line chart, and the weekly timeline that gives
-            Jez's effort the scroll it deserves.
+            Jez's headline numbers, processed insights, and weight-over-time line
+            are now hard-coded from the CSV-derived outputs. Next up: the weekly
+            date-based timeline with milestone beats and monthly callouts.
           </p>
         </div>
       </section>
