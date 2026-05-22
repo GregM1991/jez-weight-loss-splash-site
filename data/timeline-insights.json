@@ -1,0 +1,226 @@
+{
+  "recommended_story_arc": [
+    {
+      "section": "Hero",
+      "callout": "21.55 kg down in 130 days",
+      "basis": "sparse weight entries"
+    },
+    {
+      "section": "Chart",
+      "callout": "Every populated weigh-in sets a new low, from 109.85 kg to 88.3 kg.",
+      "basis": "sparse weight entries"
+    },
+    {
+      "section": "Timeline",
+      "callout": "Use weekly entries as the rhythm, with milestone badges at 5 kg, 10 kg, 15 kg, and 20 kg down.",
+      "basis": "mixed"
+    },
+    {
+      "section": "Close",
+      "callout": "130 days tracked. 21.55 kg gone. Ridiculous commitment.",
+      "basis": "daily tracking rows plus sparse weight entries"
+    }
+  ],
+  "milestone_callouts": [
+    {
+      "date": "2026-02-02",
+      "type": "milestone",
+      "title": "5 kg down",
+      "body": "Jez reached the 5 kg loss mark at 104.55 kg, 21 days from the first weigh-in.",
+      "basis": "sparse weight entries"
+    },
+    {
+      "date": "2026-03-02",
+      "type": "milestone",
+      "title": "10 kg down",
+      "body": "Jez reached the 10 kg loss mark at 99.5 kg, 49 days from the first weigh-in.",
+      "basis": "sparse weight entries"
+    },
+    {
+      "date": "2026-03-30",
+      "type": "milestone",
+      "title": "15 kg down",
+      "body": "Jez reached the 15 kg loss mark at 94.65 kg, 77 days from the first weigh-in.",
+      "basis": "sparse weight entries"
+    },
+    {
+      "date": "2026-05-11",
+      "type": "milestone",
+      "title": "20 kg down",
+      "body": "Jez reached the 20 kg loss mark at 89.85 kg, 119 days from the first weigh-in.",
+      "basis": "sparse weight entries"
+    }
+  ],
+  "monthly_callouts": [
+    {
+      "date": "2026-01-01",
+      "type": "monthly_callout",
+      "title": "January check-in",
+      "body": "visible weigh-ins show 4.55 kg lost; average calories 1871.4",
+      "basis": "daily tracking rows plus sparse weight entries"
+    },
+    {
+      "date": "2026-02-01",
+      "type": "monthly_callout",
+      "title": "February check-in",
+      "body": "visible weigh-ins show 3.8 kg lost; average calories 1840.6",
+      "basis": "daily tracking rows plus sparse weight entries"
+    },
+    {
+      "date": "2026-03-01",
+      "type": "monthly_callout",
+      "title": "March check-in",
+      "body": "visible weigh-ins show 4.85 kg lost; average calories 1885.9",
+      "basis": "daily tracking rows plus sparse weight entries"
+    },
+    {
+      "date": "2026-04-01",
+      "type": "monthly_callout",
+      "title": "April check-in",
+      "body": "visible weigh-ins show 1.9 kg lost; average calories 1972.4",
+      "basis": "daily tracking rows plus sparse weight entries"
+    },
+    {
+      "date": "2026-05-01",
+      "type": "monthly_callout",
+      "title": "May check-in",
+      "body": "visible weigh-ins show 3.5 kg lost; average calories 1830.1",
+      "basis": "daily tracking rows plus sparse weight entries"
+    }
+  ],
+  "weekly_entries": [
+    {
+      "date": "2026-01-18",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-01-18",
+      "body": "6 tracked days, 1 weigh-in, avg 1972.7 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-01-25",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-01-25",
+      "body": "7 tracked days, 1 weigh-in, avg 1837 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-02-01",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-02-01",
+      "body": "7 tracked days, 1 weigh-in, avg 1913.4 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-02-08",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-02-08",
+      "body": "7 tracked days, 1 weigh-in, avg 1806.7 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-02-15",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-02-15",
+      "body": "7 tracked days, 1 weigh-in, avg 1853.6 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-02-22",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-02-22",
+      "body": "7 tracked days, 1 weigh-in, avg 1729.9 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-03-01",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-03-01",
+      "body": "7 tracked days, 1 weigh-in, avg 1858.4 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-03-08",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-03-08",
+      "body": "7 tracked days, 1 weigh-in, avg 1827.7 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-03-15",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-03-15",
+      "body": "7 tracked days, 1 weigh-in, avg 1976.1 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-03-22",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-03-22",
+      "body": "7 tracked days, 1 weigh-in, avg 1888.6 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-03-29",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-03-29",
+      "body": "7 tracked days, 1 weigh-in, avg 1910.9 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-04-05",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-04-05",
+      "body": "7 tracked days, 1 weigh-in, avg 2131.6 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-04-12",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-04-12",
+      "body": "7 tracked days, 1 weigh-in, avg 2007.9 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-04-19",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-04-19",
+      "body": "7 tracked days, 1 weigh-in, avg 1879.7 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-04-26",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-04-26",
+      "body": "7 tracked days, 1 weigh-in, avg 1951 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-05-03",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-05-03",
+      "body": "7 tracked days, 1 weigh-in, avg 1871 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-05-10",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-05-10",
+      "body": "7 tracked days, 1 weigh-in, avg 1769.1 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-05-17",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-05-17",
+      "body": "7 tracked days, 1 weigh-in, avg 1867.3 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    },
+    {
+      "date": "2026-05-24",
+      "type": "weekly_entry",
+      "title": "Week ending 2026-05-24",
+      "body": "5 tracked days, 2 weigh-ins, 1.35 kg visible loss within the week, avg 1690.8 calories.",
+      "basis": "daily tracking rows; weight detail only when a weigh-in exists in that week"
+    }
+  ]
+}

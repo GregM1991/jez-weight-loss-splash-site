@@ -1,0 +1,575 @@
+{
+  "data_basis": {
+    "daily_rows": 130,
+    "weight_entries": 20,
+    "start_date": "2026-01-13",
+    "end_date": "2026-05-22",
+    "weight_metrics_are_sparse": true
+  },
+  "headline": {
+    "starting_weight_kg": 109.85,
+    "latest_weight_kg": 88.3,
+    "total_loss_kg": 21.55,
+    "percentage_body_weight_lost": 19.6,
+    "journey_days_first_to_latest_weigh_in": 130,
+    "journey_weeks": 18.6,
+    "avg_loss_kg_per_week": 1.16,
+    "avg_loss_kg_per_day": 0.166,
+    "highest_recorded_weight_kg": 109.85,
+    "lowest_recorded_weight_kg": 88.3,
+    "first_weigh_in_date": "2026-01-13",
+    "latest_weigh_in_date": "2026-05-22"
+  },
+  "milestones": [
+    {
+      "loss_milestone_kg": 5,
+      "target_weight_kg": 104.85,
+      "date": "2026-02-02",
+      "days_from_start": 21,
+      "weight_kg": 104.55
+    },
+    {
+      "loss_milestone_kg": 10,
+      "target_weight_kg": 99.85,
+      "date": "2026-03-02",
+      "days_from_start": 49,
+      "weight_kg": 99.5
+    },
+    {
+      "loss_milestone_kg": 15,
+      "target_weight_kg": 94.85,
+      "date": "2026-03-30",
+      "days_from_start": 77,
+      "weight_kg": 94.65
+    },
+    {
+      "loss_milestone_kg": 20,
+      "target_weight_kg": 89.85,
+      "date": "2026-05-11",
+      "days_from_start": 119,
+      "weight_kg": 89.85
+    }
+  ],
+  "weigh_in_segments": [
+    {
+      "from": "2026-01-13",
+      "to": "2026-01-19",
+      "days": 6,
+      "from_weight_kg": 109.85,
+      "to_weight_kg": 107.4,
+      "loss_kg": 2.45,
+      "rate_kg_per_week": 2.86
+    },
+    {
+      "from": "2026-01-19",
+      "to": "2026-01-28",
+      "days": 9,
+      "from_weight_kg": 107.4,
+      "to_weight_kg": 105.3,
+      "loss_kg": 2.1,
+      "rate_kg_per_week": 1.63
+    },
+    {
+      "from": "2026-01-28",
+      "to": "2026-02-02",
+      "days": 5,
+      "from_weight_kg": 105.3,
+      "to_weight_kg": 104.55,
+      "loss_kg": 0.75,
+      "rate_kg_per_week": 1.05
+    },
+    {
+      "from": "2026-02-02",
+      "to": "2026-02-09",
+      "days": 7,
+      "from_weight_kg": 104.55,
+      "to_weight_kg": 102.85,
+      "loss_kg": 1.7,
+      "rate_kg_per_week": 1.7
+    },
+    {
+      "from": "2026-02-09",
+      "to": "2026-02-16",
+      "days": 7,
+      "from_weight_kg": 102.85,
+      "to_weight_kg": 101.95,
+      "loss_kg": 0.9,
+      "rate_kg_per_week": 0.9
+    },
+    {
+      "from": "2026-02-16",
+      "to": "2026-02-23",
+      "days": 7,
+      "from_weight_kg": 101.95,
+      "to_weight_kg": 100.75,
+      "loss_kg": 1.2,
+      "rate_kg_per_week": 1.2
+    },
+    {
+      "from": "2026-02-23",
+      "to": "2026-03-02",
+      "days": 7,
+      "from_weight_kg": 100.75,
+      "to_weight_kg": 99.5,
+      "loss_kg": 1.25,
+      "rate_kg_per_week": 1.25
+    },
+    {
+      "from": "2026-03-02",
+      "to": "2026-03-09",
+      "days": 7,
+      "from_weight_kg": 99.5,
+      "to_weight_kg": 98.2,
+      "loss_kg": 1.3,
+      "rate_kg_per_week": 1.3
+    },
+    {
+      "from": "2026-03-09",
+      "to": "2026-03-16",
+      "days": 7,
+      "from_weight_kg": 98.2,
+      "to_weight_kg": 96.6,
+      "loss_kg": 1.6,
+      "rate_kg_per_week": 1.6
+    },
+    {
+      "from": "2026-03-16",
+      "to": "2026-03-23",
+      "days": 7,
+      "from_weight_kg": 96.6,
+      "to_weight_kg": 95.4,
+      "loss_kg": 1.2,
+      "rate_kg_per_week": 1.2
+    },
+    {
+      "from": "2026-03-23",
+      "to": "2026-03-30",
+      "days": 7,
+      "from_weight_kg": 95.4,
+      "to_weight_kg": 94.65,
+      "loss_kg": 0.75,
+      "rate_kg_per_week": 0.75
+    },
+    {
+      "from": "2026-03-30",
+      "to": "2026-04-07",
+      "days": 8,
+      "from_weight_kg": 94.65,
+      "to_weight_kg": 93.75,
+      "loss_kg": 0.9,
+      "rate_kg_per_week": 0.79
+    },
+    {
+      "from": "2026-04-07",
+      "to": "2026-04-13",
+      "days": 6,
+      "from_weight_kg": 93.75,
+      "to_weight_kg": 93.0,
+      "loss_kg": 0.75,
+      "rate_kg_per_week": 0.88
+    },
+    {
+      "from": "2026-04-13",
+      "to": "2026-04-20",
+      "days": 7,
+      "from_weight_kg": 93.0,
+      "to_weight_kg": 91.95,
+      "loss_kg": 1.05,
+      "rate_kg_per_week": 1.05
+    },
+    {
+      "from": "2026-04-20",
+      "to": "2026-04-27",
+      "days": 7,
+      "from_weight_kg": 91.95,
+      "to_weight_kg": 91.85,
+      "loss_kg": 0.1,
+      "rate_kg_per_week": 0.1
+    },
+    {
+      "from": "2026-04-27",
+      "to": "2026-05-04",
+      "days": 7,
+      "from_weight_kg": 91.85,
+      "to_weight_kg": 91.8,
+      "loss_kg": 0.05,
+      "rate_kg_per_week": 0.05
+    },
+    {
+      "from": "2026-05-04",
+      "to": "2026-05-11",
+      "days": 7,
+      "from_weight_kg": 91.8,
+      "to_weight_kg": 89.85,
+      "loss_kg": 1.95,
+      "rate_kg_per_week": 1.95
+    },
+    {
+      "from": "2026-05-11",
+      "to": "2026-05-18",
+      "days": 7,
+      "from_weight_kg": 89.85,
+      "to_weight_kg": 89.65,
+      "loss_kg": 0.2,
+      "rate_kg_per_week": 0.2
+    },
+    {
+      "from": "2026-05-18",
+      "to": "2026-05-22",
+      "days": 4,
+      "from_weight_kg": 89.65,
+      "to_weight_kg": 88.3,
+      "loss_kg": 1.35,
+      "rate_kg_per_week": 2.36
+    }
+  ],
+  "tracking": {
+    "daily_rows": 130,
+    "consecutive_calendar_days": 130,
+    "tracking_completion_rate": 1.0,
+    "days_with_calories": 129,
+    "days_with_protein": 129,
+    "days_with_weight": 20
+  },
+  "nutrition": {
+    "avg_calories": 1884.9,
+    "median_calories": 1804,
+    "min_calories": 972,
+    "max_calories": 3540,
+    "days_at_or_under_1800": 63,
+    "pct_days_at_or_under_1800": 48.8,
+    "avg_protein_g": 145.6,
+    "median_protein_g": 149,
+    "min_protein_g": 7,
+    "max_protein_g": 197
+  },
+  "monthly": [
+    {
+      "month": "2026-01",
+      "days_tracked": 19,
+      "weigh_ins": 3,
+      "first_weight_kg": 109.85,
+      "last_weight_kg": 105.3,
+      "visible_weight_loss_kg": 4.55,
+      "avg_calories": 1871.4,
+      "avg_protein_g": 136.4
+    },
+    {
+      "month": "2026-02",
+      "days_tracked": 28,
+      "weigh_ins": 4,
+      "first_weight_kg": 104.55,
+      "last_weight_kg": 100.75,
+      "visible_weight_loss_kg": 3.8,
+      "avg_calories": 1840.6,
+      "avg_protein_g": 133.7
+    },
+    {
+      "month": "2026-03",
+      "days_tracked": 31,
+      "weigh_ins": 5,
+      "first_weight_kg": 99.5,
+      "last_weight_kg": 94.65,
+      "visible_weight_loss_kg": 4.85,
+      "avg_calories": 1885.9,
+      "avg_protein_g": 156.9
+    },
+    {
+      "month": "2026-04",
+      "days_tracked": 30,
+      "weigh_ins": 4,
+      "first_weight_kg": 93.75,
+      "last_weight_kg": 91.85,
+      "visible_weight_loss_kg": 1.9,
+      "avg_calories": 1972.4,
+      "avg_protein_g": 152.6
+    },
+    {
+      "month": "2026-05",
+      "days_tracked": 22,
+      "weigh_ins": 4,
+      "first_weight_kg": 91.8,
+      "last_weight_kg": 88.3,
+      "visible_weight_loss_kg": 3.5,
+      "avg_calories": 1830.1,
+      "avg_protein_g": 143.2
+    }
+  ],
+  "weekly": [
+    {
+      "week_ending": "2026-01-18",
+      "start_date": "2026-01-13",
+      "end_date": "2026-01-18",
+      "days_tracked": 6,
+      "weigh_ins": 1,
+      "first_weight_kg": 109.85,
+      "last_weight_kg": 109.85,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1972.7,
+      "avg_protein_g": 137.7
+    },
+    {
+      "week_ending": "2026-01-25",
+      "start_date": "2026-01-19",
+      "end_date": "2026-01-25",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 107.4,
+      "last_weight_kg": 107.4,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1837,
+      "avg_protein_g": 147.6
+    },
+    {
+      "week_ending": "2026-02-01",
+      "start_date": "2026-01-26",
+      "end_date": "2026-02-01",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 105.3,
+      "last_weight_kg": 105.3,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1913.4,
+      "avg_protein_g": 126.9
+    },
+    {
+      "week_ending": "2026-02-08",
+      "start_date": "2026-02-02",
+      "end_date": "2026-02-08",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 104.55,
+      "last_weight_kg": 104.55,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1806.7,
+      "avg_protein_g": 130.9
+    },
+    {
+      "week_ending": "2026-02-15",
+      "start_date": "2026-02-09",
+      "end_date": "2026-02-15",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 102.85,
+      "last_weight_kg": 102.85,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1853.6,
+      "avg_protein_g": 139
+    },
+    {
+      "week_ending": "2026-02-22",
+      "start_date": "2026-02-16",
+      "end_date": "2026-02-22",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 101.95,
+      "last_weight_kg": 101.95,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1729.9,
+      "avg_protein_g": 126.7
+    },
+    {
+      "week_ending": "2026-03-01",
+      "start_date": "2026-02-23",
+      "end_date": "2026-03-01",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 100.75,
+      "last_weight_kg": 100.75,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1858.4,
+      "avg_protein_g": 137.1
+    },
+    {
+      "week_ending": "2026-03-08",
+      "start_date": "2026-03-02",
+      "end_date": "2026-03-08",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 99.5,
+      "last_weight_kg": 99.5,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1827.7,
+      "avg_protein_g": 157.3
+    },
+    {
+      "week_ending": "2026-03-15",
+      "start_date": "2026-03-09",
+      "end_date": "2026-03-15",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 98.2,
+      "last_weight_kg": 98.2,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1976.1,
+      "avg_protein_g": 140.6
+    },
+    {
+      "week_ending": "2026-03-22",
+      "start_date": "2026-03-16",
+      "end_date": "2026-03-22",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 96.6,
+      "last_weight_kg": 96.6,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1888.6,
+      "avg_protein_g": 158
+    },
+    {
+      "week_ending": "2026-03-29",
+      "start_date": "2026-03-23",
+      "end_date": "2026-03-29",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 95.4,
+      "last_weight_kg": 95.4,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1910.9,
+      "avg_protein_g": 167.4
+    },
+    {
+      "week_ending": "2026-04-05",
+      "start_date": "2026-03-30",
+      "end_date": "2026-04-05",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 94.65,
+      "last_weight_kg": 94.65,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 2131.6,
+      "avg_protein_g": 147.9
+    },
+    {
+      "week_ending": "2026-04-12",
+      "start_date": "2026-04-06",
+      "end_date": "2026-04-12",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 93.75,
+      "last_weight_kg": 93.75,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 2007.9,
+      "avg_protein_g": 155
+    },
+    {
+      "week_ending": "2026-04-19",
+      "start_date": "2026-04-13",
+      "end_date": "2026-04-19",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 93.0,
+      "last_weight_kg": 93.0,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1879.7,
+      "avg_protein_g": 141.3
+    },
+    {
+      "week_ending": "2026-04-26",
+      "start_date": "2026-04-20",
+      "end_date": "2026-04-26",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 91.95,
+      "last_weight_kg": 91.95,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1951,
+      "avg_protein_g": 167.9
+    },
+    {
+      "week_ending": "2026-05-03",
+      "start_date": "2026-04-27",
+      "end_date": "2026-05-03",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 91.85,
+      "last_weight_kg": 91.85,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1871,
+      "avg_protein_g": 142.1
+    },
+    {
+      "week_ending": "2026-05-10",
+      "start_date": "2026-05-04",
+      "end_date": "2026-05-10",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 91.8,
+      "last_weight_kg": 91.8,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1769.1,
+      "avg_protein_g": 158.9
+    },
+    {
+      "week_ending": "2026-05-17",
+      "start_date": "2026-05-11",
+      "end_date": "2026-05-17",
+      "days_tracked": 7,
+      "weigh_ins": 1,
+      "first_weight_kg": 89.85,
+      "last_weight_kg": 89.85,
+      "visible_weight_loss_kg": null,
+      "avg_calories": 1867.3,
+      "avg_protein_g": 128
+    },
+    {
+      "week_ending": "2026-05-24",
+      "start_date": "2026-05-18",
+      "end_date": "2026-05-22",
+      "days_tracked": 5,
+      "weigh_ins": 2,
+      "first_weight_kg": 89.65,
+      "last_weight_kg": 88.3,
+      "visible_weight_loss_kg": 1.35,
+      "avg_calories": 1690.8,
+      "avg_protein_g": 162.2
+    }
+  ],
+  "fun_callouts": [
+    {
+      "label": "The big number",
+      "value": "21.55 kg down",
+      "basis": "sparse weight entries"
+    },
+    {
+      "label": "Bodyweight percentage",
+      "value": "19.6% of starting weight gone",
+      "basis": "sparse weight entries"
+    },
+    {
+      "label": "Pace",
+      "value": "1.16 kg/week across 130 days",
+      "basis": "sparse weight entries"
+    },
+    {
+      "label": "New-low streak",
+      "value": "20 weigh-ins, every populated weigh-in was a new low",
+      "basis": "sparse weight entries"
+    },
+    {
+      "label": "Biggest weigh-in drop",
+      "value": "2.45 kg between 2026-01-13 and 2026-01-19",
+      "basis": "sparse weight entries"
+    },
+    {
+      "label": "Fastest drop segment",
+      "value": "2.86 kg/week pace between 2026-01-13 and 2026-01-19",
+      "basis": "sparse weight entries"
+    },
+    {
+      "label": "Spreadsheet discipline",
+      "value": "130 consecutive daily rows",
+      "basis": "daily tracking rows"
+    },
+    {
+      "label": "1800-calorie target",
+      "value": "63 of 129 logged days at or under 1800 calories",
+      "basis": "daily calorie rows"
+    },
+    {
+      "label": "Bags of potatoes",
+      "value": "About 22 one-kilo bags of potatoes",
+      "basis": "playful comparison from total loss"
+    }
+  ]
+}
