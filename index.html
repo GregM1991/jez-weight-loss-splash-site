@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jez, properly well done</title>
+    <meta
+      name="description"
+      content="A warm, data-led celebration of Jez's weight loss journey, built from the canonical CSV data."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell" aria-live="polite">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow">A toast to the spreadsheet king</p>
+          <h1 id="hero-title">
+            Jez dropped <span data-stat="totalLost">21.55</span> kg. Proper shift.
+          </h1>
+          <p class="hero__lede">
+            From the first logged weigh-in to the latest one, this is a simple,
+            respectful look at the work Jez has put in. No drama, no gym poster
+            nonsense, just a very decent well done backed by the numbers.
+          </p>
+        </div>
+
+        <aside class="hero__panel" aria-label="Headline journey numbers">
+          <p class="panel-kicker">Recorded journey</p>
+          <dl class="journey-readout">
+            <div>
+              <dt>Started at</dt>
+              <dd><span data-stat="startWeight">109.85</span> kg</dd>
+            </div>
+            <div>
+              <dt>Latest</dt>
+              <dd><span data-stat="latestWeight">88.3</span> kg</dd>
+            </div>
+            <div class="journey-readout__strong">
+              <dt>Total down</dt>
+              <dd><span data-stat="totalLost">21.55</span> kg</dd>
+            </div>
+            <div>
+              <dt>Across</dt>
+              <dd><span data-stat="durationDays">130</span> days</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="stats-section" aria-labelledby="stats-title">
+        <div class="section-intro">
+          <p class="eyebrow">CSV-derived, kilograms only</p>
+          <h2 id="stats-title">The numbers do the heavy lifting.</h2>
+          <p>
+            This page is rendered as static HTML from the canonical CSV snapshot,
+            keeping the source of truth visible while staying easy to open,
+            share, and host anywhere.
+          </p>
+        </div>
+
+        <div class="stat-stack" aria-label="Basic CSV-derived stats">
+          <article class="stat-pill stat-pill--wide">
+            <span class="stat-pill__label">First logged weigh-in</span>
+            <strong><span data-stat="startWeight">109.85</span> kg</strong>
+            <span data-stat="startDate">13 Jan 2026</span>
+          </article>
+          <article class="stat-pill stat-pill--accent">
+            <span class="stat-pill__label">Latest logged weigh-in</span>
+            <strong><span data-stat="latestWeight">88.3</span> kg</strong>
+            <span data-stat="latestDate">22 May 2026</span>
+          </article>
+          <article class="stat-pill">
+            <span class="stat-pill__label">Total recorded loss</span>
+            <strong><span data-stat="totalLost">21.55</span> kg</strong>
+            <span>Every populated weigh-in moves the story forward.</span>
+          </article>
+          <article class="stat-pill stat-pill--quiet">
+            <span class="stat-pill__label">Journey length</span>
+            <strong><span data-stat="durationDays">130</span> days</strong>
+            <span><span data-stat="weighInCount">20</span> populated weigh-ins in the CSV.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="note-section" aria-labelledby="note-title">
+        <div class="note-card">
+          <p class="eyebrow">First build slice</p>
+          <h2 id="note-title">A strong opening, ready for the full story.</h2>
+          <p>
+            The headline achievement is in place. Next up: richer journey
+            insights, a proper line chart, and the weekly timeline that gives
+            Jez's effort the scroll it deserves.
+          </p>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>

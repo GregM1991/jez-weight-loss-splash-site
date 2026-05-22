@@ -8,9 +8,9 @@ The site needs to turn Jez's spreadsheet-derived weight data into an achievement
 
 ## Solution
 
-Build a no-build, static HTML/CSS/JavaScript site that can be hosted through Netlify Drop and remain compatible with GitHub Pages as a fallback.
+Build a no-build, static HTML/CSS site that can be hosted through Netlify Drop and remain compatible with GitHub Pages as a fallback.
 
-The implementation will extract all visible spreadsheet data from the three source images into canonical CSV files. The site will load those CSVs, calculate headline stats and milestones, and present Jez's journey as a mobile-first, single-page scroll experience:
+The implementation will extract all visible spreadsheet data from the three source images into canonical CSV files. Because the CSV will never change after extraction, it should be treated as source evidence rather than something fetched at runtime. Final displayed metrics, chart points, milestones, and timeline values should be precomputed from the canonical CSV and hard-coded into the static HTML/inline data so the page can open directly from the filesystem as well as from static hosting. The site will present Jez's journey as a mobile-first, single-page scroll experience:
 
 - A hero section that leads with the headline achievement.
 - A weight-over-time chart using kilograms only.
@@ -56,31 +56,31 @@ The implementation should use the impeccable context files as design guardrails:
 26. As the site owner, I want no formal health disclaimer, so that the page keeps its informal celebratory tone.
 27. As the site owner, I want no progress photo gallery, so that the story stays spreadsheet/data-led.
 28. As a visitor, I want the site to end with a short congratulations section, so that the page has a satisfying emotional close.
-29. As the site owner, I want the project to use plain HTML, CSS, and JavaScript, so that it can be deployed quickly with no build process.
+29. As the site owner, I want the project to use plain HTML and CSS, with JavaScript only where it adds non-essential polish, so that it can be deployed quickly with no build process and opened locally without CSV fetch failures.
 30. As the site owner, I want Netlify Drop compatibility, so that I can get a shareable URL quickly.
 31. As the site owner, I want GitHub Pages compatibility as a fallback, so that hosting does not depend on one free provider.
 32. As the site owner, I want relative paths and static assets only, so that the site works across static hosts.
 33. As the site owner, I want lightweight CDN libraries allowed where useful, so that charts can be built quickly without a framework.
 34. As the site owner, I want no npm, framework, bundler, backend, or app deployment workflow, so that the site remains throwaway and same-day shippable.
-35. As the implementer, I want reusable data calculation functions, so that stats, milestones, and timeline entries are derived consistently from the CSV.
-36. As the implementer, I want data rendering separated from visual styling, so that calculations can be tested or inspected without changing the UI.
+35. As the implementer, I want final metrics, chart points, milestones, and timeline entries precomputed from the canonical CSV and hard-coded into the page, so that the finished site has no runtime CSV loading dependency.
+36. As the implementer, I want any one-off calculation work to remain inspectable in notes or scripts, so that the hard-coded values can be traced back to the canonical CSV.
 37. As the site owner, I want the final site to be manually testable on mobile, so that I can verify the shared experience before sending it to mates.
 
 ## Implementation Decisions
 
 - The product experience will be a single-page scroll, not a multi-page site.
-- The site will be static and no-build: HTML, CSS, and JavaScript only.
+- The site will be static and no-build: HTML and CSS first, with JavaScript only for optional enhancement.
 - Netlify Drop is the primary hosting target; GitHub Pages compatibility is the fallback.
-- All asset and data references should use relative paths suitable for static hosting.
-- CSV files are the canonical source for weight data after extraction.
+- All asset references should use relative paths suitable for static hosting.
+- CSV files are the canonical source for weight data after extraction, but the finished page should not fetch CSV data at runtime.
 - The source images are only temporary extraction material and should not be part of the user-facing site experience.
 - No reusable OCR or extraction pipeline is required. Manual or assisted extraction is acceptable as long as the final CSVs are sanity-checked.
 - All displayed weight values use kilograms only.
-- The implementation should derive core metrics from CSV data, including starting weight, latest/final weight, total lost, date range, milestone dates, and timeline summaries.
-- The main data-processing module should be a deep module with a small interface: ingest rows, normalise dates/weights, validate ordering, and return computed stats, chart points, milestones, weekly timeline entries, and monthly callouts.
-- The timeline module should consume processed data and produce a weekly date-based story with selected milestones and fun callouts, avoiding daily-entry overload.
-- The chart module should render a weight-over-time line chart from the processed data. Chart.js via CDN is acceptable if it speeds delivery.
-- The copy/content layer should keep first-pass copy easy to find and edit, either in clear markup sections or a small JavaScript configuration object.
+- Core metrics should be derived once from CSV data, including starting weight, latest/final weight, total lost, date range, milestone dates, and timeline summaries, then hard-coded into the final static page.
+- Any data-processing script/module is a temporary implementation aid, not a runtime dependency: ingest rows, normalise dates/weights, validate ordering, and output computed stats, chart points, milestones, weekly timeline entries, and monthly callouts for embedding.
+- Timeline content should be precomputed into a weekly date-based story with selected milestones and fun callouts, avoiding daily-entry overload.
+- The chart should render from embedded static values. SVG/HTML/CSS is preferred for simplicity; Chart.js via CDN is acceptable only if it does not introduce runtime CSV fetching.
+- The copy/content layer should keep first-pass copy and hard-coded values easy to find and edit in clear markup sections or an inline static data block.
 - `PRODUCT.md` is the source of truth for strategic design intent: brand register, users, tone, anti-references, principles, and accessibility.
 - `DESIGN.md` is the seed visual system until production CSS exists. It should guide implementation toward "The Toast at the Good Table": restrained warm base, royal-green pop-out accents, single warm sans typography, responsive timeline motion, and cheeky copy over a sincere heartfelt well done.
 - The visual system should be premium/minimal with tasteful playful or party accents, not an aggressive gym aesthetic, clinical dashboard, childish party theme, or overly corny/cheesy tribute.
@@ -95,8 +95,8 @@ The implementation should use the impeccable context files as design guardrails:
 ## Testing Decisions
 
 - Tests, if added, should focus on external behaviour and data outputs rather than DOM implementation details.
-- The highest-value test target is the data-processing module because it can be deep, deterministic, and isolated from presentation.
-- Data-processing tests should cover date parsing, weight parsing, chronological sorting, total loss calculation, min/max detection, milestone detection, weekly grouping, and monthly callout generation.
+- The highest-value verification target is the one-off data-processing output because it should justify the hard-coded page values.
+- Data-processing checks should cover date parsing, weight parsing, chronological sorting, total loss calculation, min/max detection, milestone detection, weekly grouping, and monthly callout generation.
 - CSV validation should check row count, date ordering, numeric weight values, duplicate dates, missing values, and obvious outliers.
 - Timeline tests should verify that daily data is reduced into readable weekly entries and that milestones are placed on appropriate dates.
 - Chart rendering does not need heavy automated testing; it is acceptable to manually verify that the expected points render because the chart library itself is external.

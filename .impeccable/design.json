@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-22T00:00:00.000Z",
+  "title": "Design System: Jez Weight Loss Splash Site",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "oklch(96.8% 0.012 138)",
+        "tonalRamp": [
+          "oklch(15% 0.012 138)",
+          "oklch(25% 0.012 138)",
+          "oklch(36% 0.012 138)",
+          "oklch(48% 0.012 138)",
+          "oklch(62% 0.012 138)",
+          "oklch(76% 0.012 138)",
+          "oklch(88% 0.012 138)",
+          "oklch(96.8% 0.012 138)"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Cool Royal Green",
+        "canonical": "oklch(43% 0.13 158)",
+        "tonalRamp": [
+          "oklch(15% 0.08 158)",
+          "oklch(25% 0.105 158)",
+          "oklch(35% 0.13 158)",
+          "oklch(43% 0.13 158)",
+          "oklch(56% 0.115 158)",
+          "oklch(68% 0.1 158)",
+          "oklch(80% 0.08 158)",
+          "oklch(93% 0.04 158)"
+        ]
+      },
+      "green-deep": {
+        "role": "primary",
+        "displayName": "Deep Royal Green",
+        "canonical": "oklch(31% 0.095 158)",
+        "tonalRamp": [
+          "oklch(15% 0.06 158)",
+          "oklch(24% 0.08 158)",
+          "oklch(31% 0.095 158)",
+          "oklch(42% 0.095 158)",
+          "oklch(55% 0.085 158)",
+          "oklch(68% 0.07 158)",
+          "oklch(82% 0.05 158)",
+          "oklch(94% 0.025 158)"
+        ]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Muted Toast Gold",
+        "canonical": "oklch(82% 0.105 96)",
+        "tonalRamp": [
+          "oklch(18% 0.06 96)",
+          "oklch(30% 0.08 96)",
+          "oklch(44% 0.095 96)",
+          "oklch(58% 0.105 96)",
+          "oklch(70% 0.105 96)",
+          "oklch(82% 0.105 96)",
+          "oklch(90% 0.065 96)",
+          "oklch(96% 0.03 96)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero achievement only. Big enough to feel like a toast, not a metric widget."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings and closing-card headlines."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Intro copy, explanations, and note-card prose."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Eyebrows and small proof labels. Use sparingly."
+      }
+    },
+    "shadows": [
+      {
+        "name": "ambient-panel-lift",
+        "value": "0 1.4rem 4rem oklch(30% 0.06 158 / 0.11)",
+        "purpose": "Use only for the main hero panel or a similarly important featured surface."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-quart",
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Default ease-out for entrance and responsive state transitions."
+      },
+      {
+        "name": "rise-in",
+        "value": "680ms cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Soft first-load rise used for hero, panel, stats, and note card."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desktop-grid",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hero Readout Panel",
+      "kind": "card",
+      "refersTo": "hero-panel",
+      "description": "Rounded proof panel beside the hero that keeps numbers legible without becoming a dashboard.",
+      "html": "<aside class=\"ds-hero-panel\"><p class=\"ds-kicker\">Recorded journey</p><dl class=\"ds-readout\"><div><dt>Started at</dt><dd>109.85 kg</dd></div><div class=\"ds-strong\"><dt>Total down</dt><dd>21.55 kg</dd></div></dl></aside>",
+      "css": ".ds-hero-panel { position: relative; padding: clamp(1.15rem, 4vw, 2rem); border: 1px solid oklch(83% 0.03 138); border-radius: 1.75rem; background: oklch(98% 0.01 138 / 0.84); color: oklch(22% 0.026 140); box-shadow: 0 1.4rem 4rem oklch(30% 0.06 158 / 0.11); font-family: ui-rounded, 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif; } .ds-kicker { margin: 0 0 1.25rem; color: oklch(38% 0.035 140); font-weight: 750; } .ds-readout { margin: 0; display: grid; gap: 0.75rem; } .ds-readout div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0.9rem 0; border-top: 1px solid oklch(83% 0.03 138); } .ds-readout dt { color: oklch(38% 0.035 140); font-size: 0.92rem; } .ds-readout dd { margin: 0; font-size: clamp(1.35rem, 5vw, 2.2rem); font-weight: 820; letter-spacing: -0.04em; } .ds-strong dd { color: oklch(43% 0.13 158); }"
+    },
+    {
+      "name": "Accent Stat Pill",
+      "kind": "card",
+      "refersTo": "stat-pill-accent",
+      "description": "The single strongest stat surface. Use sparingly so the green pop-out stays earned.",
+      "html": "<article class=\"ds-stat-pill-accent\"><span class=\"ds-label\">Latest logged weigh-in</span><strong>88.3 kg</strong><span>22 May 2026</span></article>",
+      "css": ".ds-stat-pill-accent { display: grid; gap: 0.35rem; padding: clamp(1rem, 4vw, 1.45rem); border-radius: 0.85rem; background: oklch(43% 0.13 158); color: oklch(96% 0.018 138); font-family: ui-rounded, 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif; } .ds-stat-pill-accent .ds-label { color: oklch(93% 0.03 138 / 0.82); font-size: 0.8rem; font-weight: 820; letter-spacing: 0.045em; text-transform: uppercase; } .ds-stat-pill-accent strong { display: block; font-size: clamp(2rem, 8vw, 4rem); line-height: 0.95; letter-spacing: -0.06em; } .ds-stat-pill-accent span:last-child { color: oklch(93% 0.03 138 / 0.82); line-height: 1.4; }"
+    },
+    {
+      "name": "Note Card",
+      "kind": "card",
+      "refersTo": "note-card",
+      "description": "Deep-green sincere transition or closing surface. It should feel like raising a glass.",
+      "html": "<div class=\"ds-note-card\"><p class=\"ds-eyebrow\">First build slice</p><h2>A strong opening, ready for the full story.</h2><p>The headline achievement is in place. Next up: richer journey insights and a proper line chart.</p></div>",
+      "css": ".ds-note-card { max-width: 820px; padding: clamp(1.5rem, 6vw, 3rem); border-radius: 1.75rem; background: oklch(31% 0.095 158); color: oklch(96% 0.018 138); font-family: ui-rounded, 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif; } .ds-note-card .ds-eyebrow { margin: 0 0 1rem; color: oklch(91% 0.04 142 / 0.86); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; } .ds-note-card h2 { max-width: 11ch; margin: 0 0 1rem; font-size: clamp(2rem, 6vw, 4.75rem); line-height: 0.94; letter-spacing: -0.06em; font-weight: 820; } .ds-note-card p { max-width: 65ch; color: oklch(91% 0.04 142 / 0.86); font-size: clamp(1.05rem, 2.3vw, 1.35rem); line-height: 1.55; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Toast at the Good Table",
+    "overview": "The implemented visual system is a restrained, warm, mobile-first celebration that behaves like a sincere toast among friends. It leads with a huge typographic achievement, uses real CSV-derived numbers as the proof, and saves its colour for cool royal-green moments that feel earned rather than sporty.\n\nThe page should feel polished, generous, and mate-to-mate. It is not a gym brand, not a medical report, not a dashboard, and not a corny party invite. It uses scale, warmth, and calm pacing first; playful accents are punctuation, not the whole sentence.",
+    "keyCharacteristics": [
+      "Warm tinted paper surfaces, never pure white.",
+      "Cool royal-green achievement accents, never neon gym green.",
+      "One warm rounded sans stack with oversized, confident hierarchy.",
+      "Flat-by-default panels with fine borders and soft ambient lift only where useful.",
+      "Cheeky copy layered over a sincere, heartfelt well done."
+    ],
+    "rules": [
+      {
+        "name": "The Pop-Out Rule",
+        "body": "The surface stays calm so the green moments can land. Use Cool Royal Green for proof points: the headline achievement, total loss, chart progression, milestones, and the final well done.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Gym Green Rule",
+        "body": "Greens must feel cool, royal, generous, and celebratory. Neon lime, protein-tub green, black-and-green aggression, and motivational-poster contrast are forbidden.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Warm Voice Rule",
+        "body": "Use the single warm rounded sans stack everywhere. Do not add a display serif, gym-style condensed face, or lazy monospace technical costume.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mate-To-Mate Rule",
+        "body": "Copy should sound like a polished friend. Cheeky is allowed; cheesy is forbidden.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Toast Rule",
+        "body": "Surfaces are calm at rest. If everything floats, nothing feels special.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do lead with Jez's achievement and make the scale obvious immediately.",
+      "Do use Cool Royal Green for achievement, progress, milestones, and closing congratulations.",
+      "Do keep the base warm, restrained, and mobile-readable.",
+      "Do use OKLCH colours and green-tinted neutrals instead of pure black or white.",
+      "Do use responsive motion that clarifies pacing and state.",
+      "Do keep humour cheeky, affectionate, and clearly supportive.",
+      "Do present the 1800 calorie target only as context for discipline, not as diet advice."
+    ],
+    "donts": [
+      "Don't use gym bro aesthetics, aggressive fitness branding, black-and-neon green, protein-brand energy, or motivational-poster visual language.",
+      "Don't use body-shaming, roast humour, before/after tropes, progress photo spectacle, or make Jez the punchline.",
+      "Don't make the site feel like a clinical dashboard, medical report, analytics product, or filter-heavy app.",
+      "Don't make the copy or look/feel overly corny, cheesy, or childish.",
+      "Don't use childish party styling, novelty-only data gimmicks, confetti overload, or cheap celebration graphics.",
+      "Don't include diet advice, nutrition-plan framing, or a formal health disclaimer.",
+      "Don't use side-stripe borders, gradient text, decorative glassmorphism, identical card grids, or the hero-metric template."
+    ]
+  }
+}
