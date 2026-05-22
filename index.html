@@ -8,11 +8,13 @@
       name="description"
       content="A warm, data-led celebration of Jez's weight loss journey, built from the canonical CSV data."
     />
+    <script>document.documentElement.classList.add('has-js');</script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main class="page-shell">
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero reveal" aria-labelledby="hero-title">
+        <div class="hero__burst" aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="hero__copy">
           <p class="eyebrow">A toast to the spreadsheet king</p>
           <h1 id="hero-title">
@@ -36,7 +38,7 @@
         </aside>
       </section>
 
-      <section class="stats-section" aria-labelledby="stats-title">
+      <section class="stats-section reveal" aria-labelledby="stats-title">
         <div class="section-intro">
           <p class="eyebrow">CSV-derived, kilograms only</p>
           <h2 id="stats-title">The numbers do the heavy lifting.</h2>
@@ -55,7 +57,7 @@
         </div>
       </section>
 
-      <section class="chart-section" aria-labelledby="chart-title">
+      <section class="chart-section reveal" aria-labelledby="chart-title">
         <div class="section-intro">
           <p class="eyebrow">Twenty weigh-ins, one direction</p>
           <h2 id="chart-title">From 109.85 kg to 88.3 kg.</h2>
@@ -84,7 +86,7 @@
         </div>
       </section>
 
-      <section class="insights-section" aria-labelledby="insights-title">
+      <section class="insights-section reveal" aria-labelledby="insights-title">
         <div class="section-intro">
           <p class="eyebrow">Little data victory laps</p>
           <h2 id="insights-title">A few reasons this deserves the big glass.</h2>
@@ -97,7 +99,7 @@
         </div>
       </section>
 
-      <section class="timeline-section" aria-labelledby="timeline-title">
+      <section class="timeline-section reveal" aria-labelledby="timeline-title">
         <div class="section-intro">
           <p class="eyebrow">Weekly rhythm, proper progress</p>
           <h2 id="timeline-title">The bit where the spreadsheet becomes a story.</h2>
@@ -135,17 +137,71 @@
         </ol>
       </section>
 
-      <section class="note-section" aria-labelledby="note-title">
-        <div class="note-card">
-          <p class="eyebrow">One last clink</p>
-          <h2 id="note-title">Jez, properly well done.</h2>
-          <p>
-            130 days tracked. Twenty populated weigh-ins. Every single one a new
-            low. The numbers are tidy, but the commitment behind them is the bit
-            worth celebrating.
-          </p>
+      <section class="closing-section reveal" aria-labelledby="note-title">
+        <div class="closing-card">
+          <div class="closing-card__copy">
+            <p class="eyebrow">One last clink</p>
+            <h2 id="note-title">Jez, properly well done.</h2>
+            <p>
+              130 days tracked. Twenty populated weigh-ins. Every single one a new
+              low. The numbers are tidy, but the commitment behind them is the bit
+              worth celebrating.
+            </p>
+            <p>
+              So here is the official verdict from the spreadsheet: ridiculous
+              shift, excellent graft, absolutely fair play. Big glass raised.
+            </p>
+          </div>
+          <div class="closing-card__seal" aria-hidden="true">
+            <span>21.55</span>
+            <small>kg down</small>
+          </div>
         </div>
       </section>
     </main>
+    <script>
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!prefersReducedMotion) {
+        const statValues = new Map();
+        document.querySelectorAll('[data-stat]').forEach((node) => {
+          const raw = node.textContent.trim();
+          const target = Number(raw);
+          const decimals = raw.includes('.') ? raw.split('.')[1].length : 0;
+          if (!Number.isNaN(target)) statValues.set(node, { target, decimals });
+        });
+
+        const animateNumber = (node, target, decimals) => {
+          const start = performance.now();
+          const duration = 900;
+          const tick = (now) => {
+            const progress = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 4);
+            node.textContent = (target * eased).toFixed(decimals).replace(/\.00$/, '');
+            if (progress < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            entry.target.querySelectorAll('[data-stat]').forEach((node) => {
+              const value = statValues.get(node);
+              if (value && !node.dataset.counted) {
+                node.dataset.counted = 'true';
+                animateNumber(node, value.target, value.decimals);
+              }
+            });
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: 0.18 });
+
+        document.querySelectorAll('.reveal').forEach((node) => observer.observe(node));
+      } else {
+        document.querySelectorAll('.reveal').forEach((node) => node.classList.add('is-visible'));
+      }
+    </script>
   </body>
 </html>

@@ -57,11 +57,16 @@ components:
     textColor: "{colors.ink}"
     rounded: "{rounded.lg}"
     padding: "clamp(1.15rem, 4vw, 2rem)"
-  note-card:
+  closing-card:
     backgroundColor: "{colors.green-deep}"
     textColor: "{colors.paper}"
     rounded: "{rounded.lg}"
-    padding: "clamp(1.5rem, 6vw, 3rem)"
+    padding: "clamp(1.5rem, 6vw, 3.4rem)"
+  closing-seal:
+    backgroundColor: "{colors.gold}"
+    textColor: "{colors.green-deep}"
+    rounded: "999px"
+    width: "clamp(8rem, 28vw, 13rem)"
 ---
 
 # Design System: Jez Weight Loss Splash Site
@@ -72,7 +77,7 @@ components:
 
 The implemented visual system is a restrained, warm, mobile-first celebration that behaves like a sincere toast among friends. It leads with a huge typographic achievement, uses real CSV-derived numbers as the proof, and saves its colour for cool royal-green moments that feel earned rather than sporty.
 
-The page should feel polished, generous, and mate-to-mate. It is not a gym brand, not a medical report, not a dashboard, and not a corny party invite. It uses scale, warmth, and calm pacing first; playful accents are punctuation, not the whole sentence.
+The page should feel polished, generous, and mate-to-mate. It is not a gym brand, not a medical report, not a dashboard, and not a corny party invite. It uses scale, warmth, and calm pacing first; playful accents are punctuation, not the whole sentence. The current implementation adds small toast-mark accents, intersection-based reveals, animated counters, and a deep-green closing seal so the final beat feels celebratory without turning into party clutter.
 
 **Key Characteristics:**
 - Warm tinted paper surfaces, never pure white.
@@ -167,8 +172,11 @@ A rounded, lightly lifted panel that gives the hero proof without turning it int
 ### Stat Pills
 A small set of varied stat surfaces. Avoid identical card-grid monotony: use different widths, one accent pill, one quiet pill, and varied tone.
 
-### Note Card
-A deep-green closing or transition surface for sincere copy. It should feel like the host raising a glass, not a modal or alert.
+### Closing Card
+A deep-green closing surface for sincere copy, paired with a rotated gold circular seal for the final achievement number. It should feel like the host raising a glass, not a modal, alert, badge wall, or novelty certificate.
+
+### Reveal Motion
+Sections reveal with a short upward fade only when JavaScript is available and reduced motion is not requested. Hero toast marks scale in once, and counters animate from zero to their final CSV-derived values. The page remains readable without JavaScript.
 
 ## 6. Do's and Don'ts
 
