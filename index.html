@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page-shell" aria-live="polite">
+    <main class="page-shell">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero__copy">
           <p class="eyebrow">A toast to the spreadsheet king</p>
@@ -53,8 +53,8 @@
           <p class="eyebrow">CSV-derived, kilograms only</p>
           <h2 id="stats-title">The numbers do the heavy lifting.</h2>
           <p>
-            This page is rendered as static HTML from the canonical CSV snapshot,
-            keeping the source of truth visible while staying easy to open,
+            This page is static HTML from the canonical CSV snapshot. The source
+            of truth stays visible, while the finished page stays easy to open,
             share, and host anywhere.
           </p>
         </div>
@@ -63,12 +63,12 @@
           <article class="stat-pill stat-pill--wide">
             <span class="stat-pill__label">First logged weigh-in</span>
             <strong><span data-stat="startWeight">109.85</span> kg</strong>
-            <span data-stat="startDate">13 Jan 2026</span>
+            <time datetime="2026-01-13" data-stat="startDate">13 Jan 2026</time>
           </article>
           <article class="stat-pill stat-pill--accent">
             <span class="stat-pill__label">Latest logged weigh-in</span>
             <strong><span data-stat="latestWeight">88.3</span> kg</strong>
-            <span data-stat="latestDate">22 May 2026</span>
+            <time datetime="2026-05-22" data-stat="latestDate">22 May 2026</time>
           </article>
           <article class="stat-pill">
             <span class="stat-pill__label">Total recorded loss</span>
@@ -95,6 +95,5 @@
         </div>
       </section>
     </main>
-
   </body>
 </html>
