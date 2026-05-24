@@ -16,15 +16,15 @@ typography:
   display:
     fontFamily: "ui-rounded, Avenir Next, Avenir, Segoe UI, system-ui, sans-serif"
     fontSize: "clamp(4rem, 19vw, 11rem)"
-    fontWeight: 850
+    fontWeight: 900
     lineHeight: 0.88
-    letterSpacing: "-0.09em"
+    letterSpacing: "-0.036em"
   headline:
     fontFamily: "ui-rounded, Avenir Next, Avenir, Segoe UI, system-ui, sans-serif"
     fontSize: "clamp(2rem, 6vw, 4.75rem)"
-    fontWeight: 820
+    fontWeight: 880
     lineHeight: 0.94
-    letterSpacing: "-0.06em"
+    letterSpacing: "-0.053em"
   body:
     fontFamily: "ui-rounded, Avenir Next, Avenir, Segoe UI, system-ui, sans-serif"
     fontSize: "clamp(1.05rem, 2.3vw, 1.35rem)"
@@ -121,9 +121,9 @@ The palette uses warm green-tinted neutrals with a cooler royal-green accent fam
 **Character:** The type is warm, sturdy, rounded, and plainspoken. The personality comes from scale and weight contrast, not from a decorative display family.
 
 ### Hierarchy
-- **Display** (850, clamp(4rem, 19vw, 11rem), line-height 0.88): Hero achievement only. Big enough to feel like a toast, not a metric widget.
-- **Headline** (820, clamp(2rem, 6vw, 4.75rem), line-height 0.94): Section headings and closing-card headlines.
-- **Title** (820, clamp(1.35rem, 5vw, 2.2rem), tight line-height): Stat readout values and future milestone titles.
+- **Display** (900, clamp(4rem, 19vw, 11rem), line-height 0.88, letter-spacing -0.036em): Hero achievement only. Big enough to feel like a toast, not a metric widget.
+- **Headline** (880, clamp(2rem, 6vw, 4.75rem), line-height 0.94, letter-spacing -0.053em): Section headings and closing-card headlines.
+- **Title** (840–880, clamp(1.35rem, 5vw, 2.2rem), tight line-height, nearly neutral tracking): Stat readout values and future milestone titles.
 - **Body** (clamp(1.05rem, 2.3vw, 1.35rem), line-height 1.55): Intro copy, explanations, and note-card prose. Keep prose at 65ch max.
 - **Label** (800, 0.78rem, 0.08em letter-spacing, uppercase): Eyebrows and small proof labels. Use sparingly.
 
