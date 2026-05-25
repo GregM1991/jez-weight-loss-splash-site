@@ -8,15 +8,15 @@ Before packaging, confirm the final site has been reviewed against `PRODUCT.md` 
 
 ## Acceptance criteria
 
-- [ ] The site runs as static files with no build step.
-- [ ] All paths are relative and work from a static host subpath.
-- [ ] The site can be opened locally for a quick smoke test without a local server.
-- [ ] The deployable page does not fetch CSV data at runtime; final metrics, chart points, and timeline values are hard-coded from the canonical CSV.
-- [ ] The deployable folder includes the HTML, CSS, canonical CSV evidence, and any required static assets. JavaScript is included only if used for optional enhancement.
-- [ ] No framework, bundler, backend, or npm workflow is required to view or deploy the site.
-- [ ] Basic deployment notes explain Netlify Drop as the primary path and GitHub Pages as the fallback.
-- [ ] Deployment notes mention `PRODUCT.md` and `DESIGN.md` as the design context used for final review.
-- [ ] If `DESIGN.md` is still marked as a seed, the notes state whether `impeccable document` was re-run after CSS existed or intentionally deferred.
+- [x] The site runs as static files with no build step.
+- [x] All paths are relative and work from a static host subpath.
+- [x] The site can be opened locally for a quick smoke test without a local server.
+- [x] The deployable page does not fetch CSV data at runtime; final metrics, chart points, and timeline values are hard-coded from the canonical CSV.
+- [x] The deployable folder includes the HTML, CSS, canonical CSV evidence, and any required static assets. JavaScript is included only if used for optional enhancement.
+- [x] No framework, bundler, backend, or npm workflow is required to view or deploy the site.
+- [x] Basic deployment notes explain Netlify Drop as the primary path and GitHub Pages as the fallback.
+- [x] Deployment notes mention `PRODUCT.md` and `DESIGN.md` as the design context used for final review.
+- [x] If `DESIGN.md` is still marked as a seed, the notes state whether `impeccable document` was re-run after CSS existed or intentionally deferred.
 
 ## Blocked by
 
